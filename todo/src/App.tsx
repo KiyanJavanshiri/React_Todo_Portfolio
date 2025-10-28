@@ -1,16 +1,21 @@
 import React from "react";
 import Container from "./layout/Container";
-import Footer from "./compositions/Footer";
+import Header from "./compositions/Header.tsx";
+import Footer from "./compositions/Footer.tsx";
 import "./styles.css";
 
 function App() {
   return (
     <>
-      <div className="flex flex-col">
-        <Container>
+      <Container>
+        <div className="min-h-screen flex flex-col">
+          <Header />
+          <main className="flex-1">
+            
+          </main>
           <Footer />
-        </Container>
-      </div>
+        </div>
+      </Container>
     </>
   );
 }
