@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", "sans-serif";
+}
+
+@layer base {
+  body {
+    @apply font-inter;
+  }
+}
