@@ -74,6 +74,20 @@ const TodoCreateModal = (props: TodoCreateModalProps) => {
                   onChange={(e) => {
                     handleChange(e);
                   }}
+                  maxLength={40}
+                  name="title"
+                  className="outline-none w-full text-base text-black font-medium leading-[143%] placeholder:text-[rgba(0,0,0,40%)]"
+                  placeholder="Task Name"
+                />
+                {!!fieldErrors.title && <p className="font-normal text-red-500 text-xs mt-1">{fieldErrors.title}</p>}
+              </div>
+              <div className="">
+                <input
+                  type="date"
+                  onChange={(e) => {
+                    handleChange(e);
+                  }}
+                  maxLength={40}
                   name="title"
                   className="outline-none w-full text-base text-black font-medium leading-[143%] placeholder:text-[rgba(0,0,0,40%)]"
                   placeholder="Task Name"
