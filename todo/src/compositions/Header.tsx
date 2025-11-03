@@ -1,7 +1,8 @@
 import React, { useMemo } from "react";
-import NotificationIcon from "@/assets/bell.svg?react";
+import Button from "@/components/Button/Button";
 import { useContext } from "react";
 import { ContextTodo } from "@/context/ContextTodo";
+import NotificationIcon from "@/assets/bell.svg?react";
 
 const Header = () => {
   const { notifications } = useContext(ContextTodo);
@@ -16,7 +17,7 @@ const Header = () => {
         <h1 className="text-2xl leading-[143%] font-semibold text-black">
           To-Do
         </h1>
-        <picture className="relative">
+        <Button onClick={() => {}} className="relative">
           {activeNotifications > 0 && (
             <div
               className={`absolute -top-2 -right-2 px-[5px] ${
@@ -27,7 +28,7 @@ const Header = () => {
             </div>
           )}
           <NotificationIcon />
-        </picture>
+        </Button>
       </div>
     </header>
   );

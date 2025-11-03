@@ -5,7 +5,7 @@ interface ButtonProps {
   className: string;
   onClick: () => void;
   type?: ButtonHTMLAttributes<HTMLButtonElement>["type"];
-  href: string;
+  href?: string;
 }
 
 const Button = (props: ButtonProps) => {
@@ -15,7 +15,7 @@ const Button = (props: ButtonProps) => {
 
   return (
     <Component
-      className={className}
+      className={`cursor-pointer ` + className}
       onClick={onClick}
       type={!href ? type : undefined}
       href={href}
