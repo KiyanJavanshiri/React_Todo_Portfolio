@@ -1,6 +1,6 @@
 import React from "react";
 
-type TaskPriority = "Low" | "Mid" | "High";
+export type TaskPriority = "Low" | "Mid" | "High";
 
 export interface Task {
   id: number;
@@ -9,4 +9,10 @@ export interface Task {
   date: Date;
   isCompleted: boolean;
   priority: TaskPriority;
+}
+
+export interface FieldValuesType {
+  title: string;
+  priority?: TaskPriority;
+  date: string;
 }
