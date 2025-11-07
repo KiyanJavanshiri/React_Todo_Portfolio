@@ -11,7 +11,7 @@ const CustomDateInput = () => {
     console.log("im working");
   };
 
-  const handleSetDate = (date: Date) => {
+  const handleSetDate = (date: string) => {
     setDate(date)
     handleOpenCalendar();
   }
