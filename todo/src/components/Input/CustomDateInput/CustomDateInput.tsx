@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import Calendar from "./Calendar";
 import CalendarIcon from "@/assets/calendar.svg?react";
 
 const CustomDateInput = () => {
@@ -18,9 +19,12 @@ const CustomDateInput = () => {
         <CalendarIcon />
       </picture>
       <span>{date || "DD/MM/YYYY"}</span>
+      <Calendar/>
       {/* {isOpen && (
 
       )} */}
     </div>
   );
 };
+
+export default CustomDateInput

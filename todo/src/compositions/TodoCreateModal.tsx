@@ -1,6 +1,7 @@
 import React, { useEffect, useState, type ChangeEvent } from "react";
 import type { FieldValuesType } from "@/utils/types";
 import { fieldValidation } from "@/utils/fieldValidation";
+import CustomDateInput from "@/components/Input/CustomDateInput/CustomDateInput";
 import Button from "@/components/Button/Button";
 import ExitIcon from "@/assets/x.svg?react";
 
@@ -31,8 +32,8 @@ const TodoCreateModal = (props: TodoCreateModalProps) => {
   const [fieldErrors, setFieldErrors] = useState<FieldErrorsType>(errors);
   const { isOpen, onClose } = props;
 
-  console.log("error:", fieldErrors);
-  console.log("data:", fields);
+  // console.log("error:", fieldErrors);
+  // console.log("data:", fields);
 
   const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
@@ -82,7 +83,7 @@ const TodoCreateModal = (props: TodoCreateModalProps) => {
                 {!!fieldErrors.title && <p className="font-normal text-red-500 text-xs mt-1">{fieldErrors.title}</p>}
               </div>
               <div className="">
-                <input
+                {/* <input
                   type="date"
                   onChange={(e) => {
                     handleChange(e);
@@ -91,7 +92,8 @@ const TodoCreateModal = (props: TodoCreateModalProps) => {
                   name="title"
                   className="outline-none w-full text-base text-black font-medium leading-[143%] placeholder:text-[rgba(0,0,0,40%)]"
                   placeholder="Task Name"
-                />
+                /> */}
+                <CustomDateInput/>
                 {!!fieldErrors.title && <p>{fieldErrors.title}</p>}
               </div>
             </form>
