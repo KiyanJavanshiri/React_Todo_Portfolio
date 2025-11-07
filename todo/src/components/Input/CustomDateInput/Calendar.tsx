@@ -33,7 +33,7 @@ const START_OF_COLUMN_CLASSES = [
 
 interface CalendarProps {
   onClose: () => void;
-  handleSetDate: (date: Date) => void;
+  handleSetDate: (date: string) => void;
 }
 
 const Calendar = ({ onClose, handleSetDate }: CalendarProps) => {
