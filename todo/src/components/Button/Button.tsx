@@ -6,10 +6,11 @@ interface ButtonProps {
   onClick: () => void;
   type?: ButtonHTMLAttributes<HTMLButtonElement>["type"];
   href?: string;
+  isDisable?: boolean
 }
 
 const Button = (props: ButtonProps) => {
-  const { children, className, onClick, type = "button", href } = props;
+  const { children, className, onClick, type = "button", href, isDisable } = props;
 
   const Component = href ? "a" : "button";
 
@@ -19,6 +20,7 @@ const Button = (props: ButtonProps) => {
       onClick={onClick}
       type={!href ? type : undefined}
       href={href}
+      disabled={!href ? isDisable : undefined}
     >
       {children}
     </Component>

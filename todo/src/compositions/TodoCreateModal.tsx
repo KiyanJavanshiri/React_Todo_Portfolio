@@ -68,7 +68,7 @@ const TodoCreateModal = (props: TodoCreateModalProps) => {
                 <ExitIcon />
               </Button>
             </div>
-            <form className="">
+            <form className="flex flex-col gap-y-3">
               <div className="">
                 <input
                   type="text"
