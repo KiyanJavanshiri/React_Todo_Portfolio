@@ -14,7 +14,16 @@ interface ContextTodoType {
   handleUpdateTask: (data: Task) => void;
 }
 
-const ContextTodo = createContext<ContextTodoType | null>(null);
+const defaultContextValue: ContextTodoType = {
+  notifications: [],
+  todo: [],
+  handleAddTask: () => {},
+  handleDeleteTask: () => {},
+  handleIsCompleted: () => {},
+  handleUpdateTask: () => {},
+};
+
+const ContextTodo = createContext<ContextTodoType>(defaultContextValue);
 
 const ContextProvider = ({ children }: { children: ReactNode }) => {
   const [todo, setTodo] = useState<Task[]>([]);
