@@ -60,7 +60,7 @@ const Calendar = ({ onClose, handleSetDate }: CalendarProps) => {
   };
 
   return (
-    <div className="absolute top-1/2 left-2/3 -translate-y-1/2 w-[400px]">
+    <div className="absolute top-1/2 left-2/3 -translate-y-1/2 w-[400px] z-10">
       <div className="p-5 rounded-[20px] border border-solid border-[rgba(0,0,0,20%)] shadow-[0_0_10px_rgba(0,0,0,10%)] bg-white">
         <div className="flex justify-between mb-6">
           <Button onClick={prevMonth} className="">

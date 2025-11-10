@@ -3,7 +3,7 @@ import React, { type ButtonHTMLAttributes, type ReactNode } from "react";
 interface ButtonProps {
   children: ReactNode;
   className: string;
-  onClick: () => void;
+  onClick?: () => void;
   type?: ButtonHTMLAttributes<HTMLButtonElement>["type"];
   href?: string;
   isDisable?: boolean

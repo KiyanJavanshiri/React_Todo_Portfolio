@@ -14,6 +14,8 @@ const TodoContent = () => {
     setIsOpen(!isOpen);
   };
 
+  console.log("todo: ", todo)
+
   return (
     <>
       <div className="">
